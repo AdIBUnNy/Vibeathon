@@ -1,0 +1,16 @@
+fastapi
+uvicorn
+python-multipart
+langchain
+langchain-community
+pypdf
+python-docx
+python-pptx
+chromadb
+tiktoken
+langchain-openai
+langchain-google-genai
+python-dotenv
+unstructured
+unstructured[pptx]
+sentence-transformers
